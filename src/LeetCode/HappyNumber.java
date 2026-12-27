@@ -35,7 +35,7 @@ public class HappyNumber {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		System.out.println("Happy Number : "+isHappy(999));
+		System.out.println("Happy Number : "+isHappy(2));
 
 	}
 
