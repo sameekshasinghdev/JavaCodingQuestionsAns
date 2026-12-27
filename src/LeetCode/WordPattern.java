@@ -6,6 +6,7 @@ import java.util.HashSet;
 public class WordPattern {
 
 	public static void main(String[] args) {
+		//290. Word Pattern
 		String pattern="abba";
 		String s="dog cat cat dog";
 

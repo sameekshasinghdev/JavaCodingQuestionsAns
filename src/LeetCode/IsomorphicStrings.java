@@ -6,7 +6,7 @@ import java.util.HashSet;
 public class IsomorphicStrings {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		// 205. Isomorphic Strings
 		String s="bbbaaaba";
 		String t= "aaabbbba";
 		
